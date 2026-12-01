@@ -18,4 +18,6 @@ tx_emailtemplate_plaintext {
     10.variables {
       pageLayout.value = PlainText
     }
+    # Remove the line breaks the templates produce around the text
+    stdWrap.trim = 1
 }
