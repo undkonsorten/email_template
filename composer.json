@@ -30,6 +30,7 @@
 	"extra": {
 		"typo3/cms": {
 			"extension-key": "email_template",
+			"version": "2.0.4",
 			"Package": {
 				"providesPackages": {}
 			}
